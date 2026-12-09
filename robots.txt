@@ -1,0 +1,7 @@
+# Демонстрационный макет: индексация закрыта.
+# В клиентской сборке заменить на:
+#   User-agent: *
+#   Allow: /
+#   Sitemap: https://potolokpro.ru/sitemap.xml
+User-agent: *
+Disallow: /
